@@ -1,0 +1,8 @@
+{
+  "unauthorized": "Unauthorized.",
+  "errorFetching": "Error fetching data.",
+  "stationHeader": "Station",
+  "priceHeader": "Price",
+  "justUpdated": "Updated just now",
+  "lastUpdated": "Last updated [value] hours ago"
+}

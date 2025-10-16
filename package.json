@@ -1,0 +1,22 @@
+{
+  "name": "MMM-Bensinpriser-Swe",
+  "version": "1.0.0",
+  "description": "MMM-Bensinpriser-Swe is a MagicMirror² module that displays fuel prices for your chosen gas stations in Sweden.",
+  "main": "MMM-Bensinpriser-Swe.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/OsamaB/MMM-Bensinpriser-Swe.git"
+  },
+  "keywords": [
+    "Magic Mirror",
+    "fuel",
+    "fuelprices",
+    "Sweden"
+  ],
+  "author": "OsamaB",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/OsamaB/MMM-Bensinpriser-Swe/issues"
+  },
+  "homepage": "https://github.com/OsamaB/MMM-Bensinpriser-Swe"
+}

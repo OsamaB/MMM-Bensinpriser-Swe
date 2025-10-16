@@ -1,0 +1,8 @@
+{
+  "unauthorized": "Obehörig.",
+  "errorFetching": "Det gick inte att hämta data.",
+  "stationHeader": "Station",
+  "priceHeader": "Pris",
+  "justUpdated": "Precis uppdaterad",
+  "lastUpdated": "Senast uppdaterad [value] timmar sen"
+}

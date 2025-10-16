@@ -1,0 +1,8 @@
+{
+  "unauthorized": "Uautorisert.",
+  "errorFetching": "Feil ved henting av data.",
+  "stationHeader": "Stasjon",
+  "priceHeader": "Pris",
+  "justUpdated": "Oppdatert nå nettopp",
+  "lastUpdated": "Sist oppdatert for [value] timer siden"
+}
